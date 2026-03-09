@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "choH"
+version = "0.1.0"
+description = "Python module for changepoint detection"
+requires-python = ">=3.9"
+license = "GPL-3.0-only"
+
+authors = [
+  { name = "Kyle Russell", email = "russel28@lancaster.ac.uk" }
+]
+
+maintainers = [
+  { name = "Kyle Russell", email = "russel28@lancaster.ac.uk" }
+]
+
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent"
+]
+
+dependencies = [
+  "numpy",
+  "scipy"
+]
+
+[tool.setuptools]
+packages = ["choH"]
